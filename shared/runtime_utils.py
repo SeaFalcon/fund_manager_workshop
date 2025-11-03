@@ -139,6 +139,7 @@ def create_agentcore_runtime_role(agent_name, region):
                 ]
             },
             {
+                #  Claude 모델을 사용하기 위해선 권한 필요
                 "Sid": "MarketplacePermissions",
                 "Effect": "Allow",
                 "Action": [
